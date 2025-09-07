@@ -1,0 +1,115 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Sally Mansour — Star Certificate</title>
+  <link rel="icon" type="image/png" href="favicon.png">
+  <style>
+    :root {
+      --bg: #ffffff;
+      --text: #111111;
+      --muted: #666666;
+      --accent: #111111;
+      --border: #e6e6e6;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      color: var(--text);
+      background: var(--bg);
+      line-height: 1.6;
+    }
+    header {
+      position: sticky; top: 0; z-index: 10;
+      background: rgba(255,255,255,0.92);
+      backdrop-filter: saturate(180%) blur(6px);
+      border-bottom: 1px solid var(--border);
+    }
+    .nav {
+      max-width: 1100px; margin: 0 auto; display: flex; align-items: center; justify-content: space-between;
+      padding: 14px 18px;
+    }
+    .nav a {
+      color: var(--text); text-decoration: none; margin: 0 10px; font-weight: 600;
+    }
+    .container { max-width: 1100px; margin: 0 auto; padding: 28px 18px; }
+    h1, h2, h3 { line-height: 1.2; margin: 0 0 12px; }
+    .grid { display: grid; grid-template-columns: 1fr; gap: 24px; }
+    @media (min-width: 900px) { .grid.two { grid-template-columns: 1.1fr 0.9fr; } }
+    figure { margin: 0; border: 1px solid var(--border); padding: 10px; border-radius: 10px; }
+    img { max-width: 100%; height: auto; display: block; }
+    table { width: 100%; border-collapse: collapse; border: 1px solid var(--border); }
+    th, td { border-bottom: 1px solid var(--border); padding: 10px 12px; text-align: left; }
+    th { background: #fafafa; }
+    .muted { color: var(--muted); }
+    footer { padding: 40px 18px; border-top: 1px solid var(--border); text-align: center; color: var(--muted); }
+    .tag { display: inline-block; padding: 2px 8px; border: 1px solid var(--border); border-radius: 999px; font-size: 12px; margin-right: 6px; }
+    .card { border: 1px solid var(--border); border-radius: 12px; padding: 18px; }
+    .ref-link { text-decoration: none; font-weight: 600; }
+  </style>
+</head>
+<body>
+  <header>
+    <nav class="nav">
+      <div><span class="tag">Star</span> Sally Mansour</div>
+      <div>
+        <a href="#home">Home</a>
+        <a href="#star-data">Star Data</a>
+        <a href="Sally_Mansour_Wikipedia.html">Reference</a>
+      </div>
+    </nav>
+  </header>
+
+  <main class="container">
+    <section id="home" class="grid two">
+      <div>
+        <h1>Certificate</h1>
+        <p class="muted">Dedication Date: September 24, 2025</p>
+        <figure>
+          <img src="Sally_Mansour_Certificate_final.png" alt="Certificate for Sally Mansour">
+        </figure>
+      </div>
+      <div>
+        <h2>Star Summary</h2>
+        <div class="card">
+          <p><strong>Name:</strong> Sally Mansour</p>
+          <p><strong>Constellation:</strong> Leo</p>
+          <p><strong>Spectral Type:</strong> G2V</p>
+          <p><strong>Distance:</strong> 142 light-years</p>
+          <p><strong>Coordinates (J2000):</strong><br> RA 10h 22m 13.5s • Dec +12° 34′ 56″</p>
+          <p><strong>Temperature:</strong> 5790 K</p>
+        </div>
+        <h2 style="margin-top:24px;">Star Map</h2>
+        <figure>
+          <img src="Sally_Mansour_Star_Map_final.png" alt="Star map for Sally Mansour">
+        </figure>
+      </div>
+    </section>
+
+    <section id="star-data" style="margin-top: 26px;">
+      <h2>Star Data</h2>
+      <table>
+        <tbody>
+          <tr><th>Star Name</th><td>Sally Mansour</td></tr>
+          <tr><th>Dedication Date</th><td>September 24, 2025</td></tr>
+          <tr><th>Spectral Type</th><td>G2V</td></tr>
+          <tr><th>Right Ascension (RA)</th><td>10h 22m 13.5s</td></tr>
+          <tr><th>Declination (Dec)</th><td>+12° 34′ 56″</td></tr>
+          <tr><th>Distance</th><td>142 light-years</td></tr>
+          <tr><th>Constellation</th><td>Leo</td></tr>
+          <tr><th>Temperature</th><td>5790 K</td></tr>
+        </tbody>
+      </table>
+      <p style="margin-top:12px;">
+        For an encyclopedia-style overview, see the <a class="ref-link" href="Sally_Mansour_Wikipedia.html">reference page</a>.
+      </p>
+    </section>
+  </main>
+
+  <footer>
+    <div>© 2025</div>
+  </footer>
+</body>
+</html>
